@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: juv
-  version: "0.5.0"
+  version: "0.5.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/juv-${{ version }}.tar.gz
-  sha256: 3d2b9b07b46afd850f0c3da61d59855dbb7e25698b34f37a10fcb26839adb12f
+  sha256: 9c94311281abd46e5d610e28ddef7088657b80ae7d9dbc352ee59cd08519c73b
 
 build:
   number: 0
